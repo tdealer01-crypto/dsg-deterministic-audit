@@ -1,0 +1,5 @@
+{
+  "name": "CCDAD-100 Audit Dashboard",
+  "description": "Cross-Cloud Deterministic Audit Dashboard for monitoring system consistency and proof-of-determinism across global regions.",
+  "requestFramePermissions": []
+}
